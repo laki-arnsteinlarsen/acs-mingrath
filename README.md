@@ -167,6 +167,8 @@ Skills that ship with Claude Code or are maintained by Anthropic.
 - [mutation-testing](https://github.com/anthropics/skills) - Runs mutation testing analysis to identify weak tests and improve test suite effectiveness using Stryker or mutmut.
 - [load-testing](https://github.com/anthropics/skills) - Creates load testing scripts with k6 or Artillery including scenarios, thresholds, and performance baseline tracking.
 - [contract-testing](https://github.com/anthropics/skills) - Implements contract tests between services using Pact or similar frameworks with broker integration.
+- [tdd-loop-master](https://github.com/laki-arnsteinlarsen/strategistkit-skills/tree/main/tdd-loop-master) - Drives red-green-refactor: builds a test list, writes tests first, keeps the discipline tight.
+- [systematic-bug-debugger](https://github.com/laki-arnsteinlarsen/strategistkit-skills/tree/main/systematic-bug-debugger) - Root-cause debugging from symptoms and stack traces; handles heisenbugs and "works locally, fails in prod".
 
 ### Code Quality
 
@@ -175,6 +177,7 @@ Skills that ship with Claude Code or are maintained by Anthropic.
 - [dependency-audit](https://github.com/anthropics/skills) - Audits project dependencies for security vulnerabilities, license compatibility, and outdated versions with upgrade paths.
 - [tech-debt-tracker](https://github.com/anthropics/skills) - Identifies and catalogs technical debt with severity ratings, estimated effort, and suggested remediation approaches.
 - [linter-config](https://github.com/anthropics/skills) - Generates and maintains linter configurations (ESLint, Ruff, Clippy) aligned with team coding standards.
+- [socratic-code-reviewer](https://github.com/laki-arnsteinlarsen/strategistkit-skills/tree/main/socratic-code-reviewer) - Reviews code/diffs by interrogating intent, edge cases, and trade-offs; a senior reviewer's questions, not a checklist.
 
 ### Mobile
 
